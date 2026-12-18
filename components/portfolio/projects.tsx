@@ -183,7 +183,7 @@
 //                     href={project.links.demo}
 //                     target="_blank"
 //                     rel="noopener noreferrer"
-//                     className="text-xs px-2 py-1 bg-primary text-white rounded hover:bg-primary/90"
+//                     className="text-xs font-medium px-3 py-1.5 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
 //                   >
 //                     Demo
 //                   </a>
@@ -252,7 +252,7 @@
 //                   href={project.links.demo}
 //                   target="_blank"
 //                   rel="noopener noreferrer"
-//                   className="text-xs px-2 py-1 bg-primary text-white rounded hover:bg-primary/90"
+//                   className="text-xs font-medium px-3 py-1.5 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
 //                 >
 //                   Demo
 //                 </a>
@@ -410,7 +410,7 @@ export function Projects() {
                       href={project.links.demo}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-xs px-2 py-1 bg-primary text-white rounded hover:bg-primary/90"
+                      className="text-xs font-medium px-3 py-1.5 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
                     >
                       {t("projects.buttons.demo")}
                     </a>
@@ -421,7 +421,7 @@ export function Projects() {
                       href={project.links.github}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-xs px-2 py-1 border border-border rounded hover:border-primary"
+                      className="text-xs font-medium px-3 py-1.5 bg-secondary text-foreground border border-border rounded-md hover:border-primary hover:text-primary transition-colors"
                     >
                       {t("projects.buttons.code")}
                     </a>
@@ -458,16 +458,16 @@ export function Projects() {
               </div>
 
               {project.internal && (
-                <span className="inline-block px-2 py-1 text-[10px] font-medium text-yellow-400 bg-yellow-400/10 rounded mb-2">
+                <span className="inline-block px-2 py-1 text-xs font-medium text-yellow-400 bg-yellow-400/10 rounded mb-2">
                   {t("projects.buttons.internal")}
                 </span>
               )}
 
-              <h4 className="font-semibold text-foreground mb-2 text-sm group-hover:text-primary transition-colors">
+              <h4 className="font-semibold text-foreground mb-2 text-base group-hover:text-primary transition-colors">
                 {project.title}
               </h4>
 
-              <p className="text-xs text-muted-foreground mb-3">
+              <p className="text-sm text-muted-foreground mb-3 leading-relaxed">
                 {project.description}
               </p>
 
@@ -475,7 +475,7 @@ export function Projects() {
                 {project.tech.slice(0, 6).map((tech) => (
                   <span
                     key={tech}
-                    className="px-2 py-0.5 text-[10px] font-mono text-muted-foreground bg-secondary rounded"
+                    className="px-2 py-0.5 text-xs font-mono text-muted-foreground bg-secondary rounded"
                   >
                     {tech}
                   </span>
@@ -488,7 +488,7 @@ export function Projects() {
                     href={project.links.demo}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-xs px-2 py-1 bg-primary text-white rounded hover:bg-primary/90"
+                    className="text-xs font-medium px-3 py-1.5 bg-primary text-white rounded-md hover:bg-primary/90 transition-colors"
                   >
                     {t("projects.buttons.demo")}
                   </a>
@@ -499,7 +499,7 @@ export function Projects() {
                     href={project.links.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-xs px-2 py-1 border border-border rounded hover:border-primary"
+                    className="text-xs font-medium px-3 py-1.5 bg-secondary text-foreground border border-border rounded-md hover:border-primary hover:text-primary transition-colors"
                   >
                     {t("projects.buttons.code")}
                   </a>
