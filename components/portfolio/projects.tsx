@@ -305,12 +305,13 @@ type ProjectItem = {
   tech: string[]
   featured?: boolean
   internal?: boolean
+  hidden?: boolean
 }
 
 export function Projects() {
   const { t } = useLanguage()
   const items: ProjectItem[] = t("projects.items")
-  const projects = items.map((item) => ({ ...item, links: projectMeta[item.title]?.links ?? { demo: null, github: null } }))
+  const projects = items.filter((item) => !item.hidden).map((item) => ({ ...item, links: projectMeta[item.title]?.links ?? { demo: null, github: null } }))
 
   const featuredProjects = projects.filter((p) => p.featured)
   const otherProjects = projects.filter((p) => !p.featured)
@@ -330,7 +331,7 @@ export function Projects() {
         </div>
 
         {/* Featured Projects */}
-        <div className="grid md:grid-cols-2 gap-6 mb-12">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
           {featuredProjects.map((project) => (
             <div
               key={project.title}
