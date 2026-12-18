@@ -389,7 +389,7 @@ export function Projects() {
                   {project.title}
                 </h3>
 
-                <p className="text-muted-foreground text-sm mb-4 leading-relaxed">
+                <p className="text-muted-foreground text-sm mb-4 leading-relaxed text-justify hyphens-auto">
                   {project.description}
                 </p>
 
@@ -467,7 +467,7 @@ export function Projects() {
                 {project.title}
               </h4>
 
-              <p className="text-sm text-muted-foreground mb-3 leading-relaxed">
+              <p className="text-sm text-muted-foreground mb-3 leading-relaxed text-justify hyphens-auto">
                 {project.description}
               </p>
 
