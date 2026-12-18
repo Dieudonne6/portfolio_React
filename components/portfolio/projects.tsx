@@ -285,6 +285,7 @@ import { useLanguage } from "@/contexts/language-context"
 
 // Données non-textuelles (liens, statut) : ne dépendent pas de la langue
 const projectMeta: Record<string, { links: { demo: string | null; github: string | null } }> = {
+  "BioPlus Labo": { links: { demo: "https://biopluslabo.com/", github: null } },
   "ProjetLivre API": {
     links: {
       demo: "https://projetlivre-3.onrender.com/api/documentation",

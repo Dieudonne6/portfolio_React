@@ -180,6 +180,17 @@
     },
     "items": [
       {
+        "title": "BioPlus Labo",
+        "description": "Plateforme web d’un laboratoire d’analyses médicales : catalogue des analyses avec tarifs, prise de rendez-vous et envoi d’ordonnances via WhatsApp, et back-office d’administration.",
+        "tech": [
+          "Laravel",
+          "MySQL",
+          "JavaScript",
+          "Bootstrap"
+        ],
+        "featured": true
+      },
+      {
         "title": "EcoTrack API",
         "description": "Système de traçabilité supply chain avec QR codes et checkpoints GPS. Détection de fraude logistique et support IoT.",
         "tech": [
