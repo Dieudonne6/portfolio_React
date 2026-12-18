@@ -14,7 +14,7 @@
 //     featured: false,
 //     internal: false,
 //     links: {
-//       demo: "https://projetlivre-3.onrender.com/api/documentation",
+//       demo: null,
 //       github: "https://github.com/Dieudonne6/ProjetLivre.git",
 //     },
 //   },
@@ -49,7 +49,7 @@
 //     tech: ["Laravel 12", "PostgreSQL", "UUID", "QR Code"],
 //     featured: false,
 //     links: {
-//       demo: "#",
+//       demo: null,
 //       github: "https://github.com/Dieudonne6/eco_track_api",
 //     },
 //   },
@@ -83,7 +83,7 @@
 //   //   tech: ["node js", "JavaScript", "Sequelize", "Swagger"],
 //   //   featured: false,
 //   //   links: {
-//   //     demo: "#",
+//   //     demo: null,
 //   //     github: "https://github.com/Dieudonne6/",
 //   //   },
 //   // },
@@ -288,15 +288,15 @@ const projectMeta: Record<string, { links: { demo: string | null; github: string
   "BioPlus Labo": { links: { demo: "https://biopluslabo.com/", github: null } },
   "ProjetLivre API": {
     links: {
-      demo: "https://projetlivre-3.onrender.com/api/documentation",
+      demo: null,
       github: "https://github.com/Dieudonne6/ProjetLivre.git",
     },
   },
   "ForYou API": { links: { demo: null, github: null } },
   "SchoolBox": { links: { demo: null, github: null } },
-  "EcoTrack API": { links: { demo: "#", github: "https://github.com/Dieudonne6/eco_track_api" } },
-  "Smart Mobility Analytics": { links: { demo: "#", github: "https://github.com/Dieudonne6/smart_mobility_api" } },
-  "GesCom": { links: { demo: "#", github: "https://github.com/Dieudonne6/GestionCommerciale" } },
+  "EcoTrack API": { links: { demo: null, github: "https://github.com/Dieudonne6/eco_track_api" } },
+  "Smart Mobility Analytics": { links: { demo: null, github: "https://github.com/Dieudonne6/smart_mobility_api" } },
+  "GesCom": { links: { demo: null, github: "https://github.com/Dieudonne6/GestionCommerciale" } },
 }
 
 type ProjectItem = {
