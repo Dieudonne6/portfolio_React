@@ -181,7 +181,7 @@
     "items": [
       {
         "title": "BioPlus Labo",
-        "description": "Plateforme web d’un laboratoire d’analyses médicales : catalogue des analyses avec tarifs, prise de rendez-vous et envoi d’ordonnances via WhatsApp, et back-office d’administration.",
+        "description": "Site web d’un laboratoire d’analyses médicales : catalogue des analyses avec tarifs, prise de rendez-vous et envoi d’ordonnances via WhatsApp.",
         "tech": [
           "Laravel",
           "MySQL",

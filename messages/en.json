@@ -181,7 +181,7 @@
     "items": [
       {
         "title": "BioPlus Labo",
-        "description": "Web platform for a medical laboratory: test catalogue with prices, appointment booking and prescription submission via WhatsApp, and an admin back-office.",
+        "description": "Website for a medical laboratory: test catalogue with prices, appointment booking and prescription submission via WhatsApp.",
         "tech": [
           "Laravel",
           "MySQL",

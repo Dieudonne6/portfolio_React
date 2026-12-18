@@ -335,25 +335,39 @@ export function Projects() {
           {featuredProjects.map((project) => (
             <div
               key={project.title}
-              className="group relative p-6 bg-card border border-border rounded-xl hover:border-primary/50 transition-all duration-300 overflow-hidden"
+              className="group relative flex flex-col p-6 bg-card border border-border rounded-xl hover:border-primary/50 transition-all duration-300 overflow-hidden"
             >
               {/* Glow effect */}
               <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity" />
 
-              <div className="relative">
+              <div className="relative flex flex-col flex-1">
                 <div className="flex items-center justify-between mb-4">
                   <div className="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center">
                     <Folder className="w-6 h-6 text-primary" />
                   </div>
                   <div className="flex gap-2">
                     {project.links.demo && (
-                      <div className="p-2 text-muted-foreground hover:text-primary transition-colors">
+                      <a
+                        href={project.links.demo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`${t("projects.buttons.demo")} ${project.title}`}
+                        className="p-2 text-muted-foreground hover:text-primary transition-colors"
+                      >
                         <ExternalLink className="w-5 h-5" />
-                      </div>
+                      </a>
                     )}
-                    <div className="p-2 text-muted-foreground hover:text-primary transition-colors">
-                      <Github className="w-5 h-5" />
-                    </div>
+                    {project.links.github && (
+                      <a
+                        href={project.links.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`GitHub ${project.title}`}
+                        className="p-2 text-muted-foreground hover:text-primary transition-colors"
+                      >
+                        <Github className="w-5 h-5" />
+                      </a>
+                    )}
                   </div>
                 </div>
 
@@ -390,7 +404,7 @@ export function Projects() {
                   ))}
                 </div>
 
-                <div className="flex gap-2 mt-3">
+                <div className="flex gap-2 mt-auto pt-4">
                   {project.links.demo && (
                     <a
                       href={project.links.demo}
@@ -426,11 +440,21 @@ export function Projects() {
           {otherProjects.map((project) => (
             <div
               key={project.title}
-              className="group p-5 bg-card border border-border rounded-xl hover:border-primary/50 transition-all duration-300"
+              className="group flex flex-col p-5 bg-card border border-border rounded-xl hover:border-primary/50 transition-all duration-300"
             >
               <div className="flex items-center justify-between mb-3">
                 <Folder className="w-8 h-8 text-primary/70" />
-                <Github className="w-4 h-4 text-muted-foreground group-hover:text-primary transition-colors" />
+                {project.links.github && (
+                  <a
+                    href={project.links.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`GitHub ${project.title}`}
+                    className="text-muted-foreground hover:text-primary transition-colors"
+                  >
+                    <Github className="w-4 h-4" />
+                  </a>
+                )}
               </div>
 
               {project.internal && (
@@ -458,7 +482,7 @@ export function Projects() {
                 ))}
               </div>
 
-              <div className="flex gap-2 mt-3">
+              <div className="flex gap-2 mt-auto pt-3">
                 {project.links.demo && (
                   <a
                     href={project.links.demo}
